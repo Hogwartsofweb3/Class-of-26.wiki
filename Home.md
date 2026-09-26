@@ -20,4 +20,4 @@ Company law is the legal framework that governs the creation, operation, managem
 3. Private Company: A registered corporate entity whose shares cannot be freely offered to the general public.
 4. Public Company: A registered corporate entity permitted to offer its securities or shares to the public through listings or exchanges.
 
-[x.com/Hogwartsofweb3](x.com/Hogwartsofweb3)
+[Hogwartss X Profile](x.com/Hogwartsofweb3)
